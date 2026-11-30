@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#8E1B1B">
+<title>Aishwarya Sharma &amp; Arpit Tiwari · Wedding Invitation</title>
+<!--
+=====================================================================
+  WEDDING DETAILS — copied exactly as given
+---------------------------------------------------------------------
+  Bride ............ Aishwarya Sharma
+  Groom ............ Arpit Tiwari
+  Name order ....... Bride & Groom
+  Initials ......... A&A
+  Blessing line .... Shree Ganeshaya Namah
+  Hero subtitle .... Wedding Invitation
+  Main date ........ 12 December 2026   (no time given — the countdown
+                     targets the Baraat, 12 Dec 2026 · 6:00 PM, IST +05:30)
+  Venue ............ Red Queen
+  Address .......... Dhimrapur Road, Raigarh
+  Google Maps ...... https://maps.app.goo.gl/qAXw6X1NEfEATXX17
+  Families line .... With love, the Tiwari and Sharma families
+  Bride bio ........ (written by designer, as requested)
+  Groom bio ........ (written by designer, as requested)
+  Footer message ... (written by designer, as requested)
+  Dress code ....... not given → left out
+  RSVP phone ....... not given → WhatsApp button left out
+
+  FUNCTIONS (Function | Date | Day | Time | Venue)
+  Haldi     | 11 Dec 2026 | Friday | 12:00 PM | Red Queen
+  Sangeet   | 11 Dec 2026 | Friday | 8:00 PM  | Red Queen
+  Baraat    | 12 Dec 2026 | Sat    | 6:00 PM  | Red Queen
+  Reception | 12 Dec 2026 | Sat    | 8:30 PM  | Red Queen
+
+  MUSIC: put your song file beside this page, named exactly song.mp3.
+  It starts when the envelope is opened; the round button pauses/plays it.
+  If song.mp3 is missing, the button simply stays hidden.
+=====================================================================
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js','locked');</script>
+<style>
+/* VOICE  : tender, regal, celebratory — a royal Rajasthani invitation card
+   IDEA   : a sindoor-red envelope that opens onto an ivory jharokha-arch card
+   PICTURE: marigold torans, gold arches, mandala, hand-drawn couple caricatures
+   COLOUR : ivory paper, sindoor red, marigold, antique gold, mango-leaf green
+   TYPE   : Pinyon Script names · Cinzel labels · Cormorant Garamond text      */
+
+/* ================= 0. TOKENS (STYLE DNA) ================= */
+:root{
+  --paper:#FBF4E6;   /* page background, handmade ivory paper */
+  --sand:#F3E3C3;    /* section tint, sandstone */
+  --card:#FFFAF0;    /* cards */
+  --sindoor:#8E1B1B; /* headings, deep bands */
+  --vermilion:#B8322A;/* accent, buttons */
+  --marigold:#E8892B;/* accent 2, petals, trail */
+  --gold:#C9A24A;    /* borders, ornaments, dots */
+  --gold-lt:#E8D3A6; /* hairlines, inner borders */
+  --leaf:#5E7A3A;    /* mango leaves on torans */
+  --ink:#3B1F14;     /* body text */
+  --muted:#6B4A3A;   /* secondary text */
+  --f-script:'Pinyon Script','Great Vibes',cursive;
+  --f-caps:'Cinzel',Georgia,'Times New Roman',serif;
+  --f-serif:'Cormorant Garamond',Cormorant,Georgia,serif;
+  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .28 0 0 0 0 .14 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --jaali:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23C9A24A' stroke-opacity='.22' stroke-width='1'%3E%3Cpath d='M28 4c6 8 6 16 0 24c-6-8-6-16 0-24zM28 28c6 8 6 16 0 24c-6-8-6-16 0-24zM4 28c8-6 16-6 24 0c-8 6-16 6-24 0zM28 28c8-6 16-6 24 0c-8 6-16 6-24 0z'/%3E%3Ccircle cx='28' cy='28' r='3'/%3E%3C/g%3E%3C/svg%3E");
+  color-scheme:light;
+}
+
+/* ================= 1. BASE ================= */
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+html.locked,html.locked body{overflow:hidden}
+body{margin:0;background:var(--paper) var(--noise);color:var(--ink);font:500 18px/1.6 var(--f-serif);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--vermilion);outline-offset:3px;border-radius:4px}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+#page{position:relative}
+.band{position:relative;padding:clamp(72px,11vw,128px) max(20px,env(safe-area-inset-right)) clamp(72px,11vw,128px) max(20px,env(safe-area-inset-left))}
+.band.sand{background:var(--sand) var(--jaali)}
+.band.deep{background:radial-gradient(120% 90% at 50% 0%,#A3241F 0%,var(--sindoor) 55%,#6E1414 100%);color:var(--card)}
+.band.deep::before{content:"";position:absolute;inset:0;background:var(--jaali);opacity:.55;pointer-events:none}
+.wrap{position:relative;max-width:1080px;margin:0 auto}
+
+/* section header: gold eyebrow, script title, ornament */
+.sh{text-align:center;margin:0 auto clamp(36px,6vw,60px)}
+.eyebrow{font:500 14px/1.4 var(--f-caps);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.sh h2{font:400 clamp(46px,11vw,72px)/1.05 var(--f-script);color:var(--sindoor);margin:0;text-wrap:balance}
+.deep .sh h2{color:var(--card)}
+.orn{width:min(260px,70vw);height:26px;margin:14px auto 0;color:var(--gold)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 28px;border-radius:999px;
+  font:600 14px/1 var(--f-caps);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer;
+  color:var(--card);background:linear-gradient(180deg,var(--vermilion),var(--sindoor));border:1px solid #D9B65E;
+  box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--gold),0 10px 24px -12px rgba(110,20,20,.6);transition:transform .3s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn[hidden]{display:none}
+.btn.ghost{color:var(--sindoor);background:var(--card)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* scroll reveal */
+.js .rv{opacity:0;transform:translateY(28px)}
+.js .rv.in{opacity:1;transform:none;transition:opacity .9s ease var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ================= 2. OPENING ENVELOPE (5.1) ================= */
+#gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;
+  padding:max(20px,env(safe-area-inset-top)) 20px max(20px,env(safe-area-inset-bottom));
+  background:radial-gradient(90% 70% at 50% 45%,#FFF9EE 0%,var(--paper) 55%,#EBD7B0 100%),var(--paper)}
+#gate::before{content:"";position:absolute;inset:0;background:var(--jaali);opacity:.7}
+.gate-inner{position:relative;display:flex;flex-direction:column;align-items:center;gap:clamp(22px,5vh,40px);width:100%}
+.gate-blessing{font:500 14px/1.4 var(--f-caps);letter-spacing:.24em;text-transform:uppercase;color:var(--sindoor);margin:0;text-align:center}
+.gate-hint{font:italic 500 18px/1.4 var(--f-serif);color:var(--muted);margin:0;animation:hint 2.4s ease-in-out infinite}
+@keyframes hint{50%{opacity:.45}}
+.env{position:relative;width:min(88vw,440px);aspect-ratio:3/2;perspective:1400px;filter:drop-shadow(0 24px 30px rgba(110,20,20,.28))}
+.env>*{position:absolute}
+.env-back{inset:0;border-radius:6px;background:linear-gradient(160deg,#A8261F,#7E1717)}
+.env-back::after{content:"";position:absolute;inset:8px;border:1px solid rgba(232,211,166,.55);border-radius:3px}
+.env-card{left:6%;right:6%;top:7%;bottom:7%;z-index:2;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;padding:10px;
+  background:var(--card) var(--noise);box-shadow:inset 0 0 0 5px var(--card),inset 0 0 0 6px var(--gold)}
+.ec-mono{font:400 clamp(34px,9vw,48px)/1 var(--f-script);color:var(--sindoor)}
+.ec-names{font:600 14px/1.3 var(--f-caps);letter-spacing:.08em;color:var(--ink)}
+.ec-sub{font:italic 500 16px/1.2 var(--f-serif);color:var(--muted)}
+.env-pocket{inset:0;width:100%;height:100%;z-index:3}
+.env-flap{left:0;top:0;width:100%;height:62%;z-index:4;transform-origin:50% 0;backface-visibility:visible}
+.seal,.seal-fx{left:50%;top:62%;width:clamp(78px,22vw,96px);aspect-ratio:1;transform:translate(-50%,-50%)}
+.seal{z-index:6;border:0;padding:0;background:none;cursor:pointer;border-radius:50%;animation:sealPulse 2.4s ease-in-out infinite}
+.seal svg{width:100%;height:100%;filter:drop-shadow(0 4px 6px rgba(60,10,10,.45))}
+@keyframes sealPulse{50%{transform:translate(-50%,-50%) scale(1.05)}}
+.seal-fx{z-index:7;pointer-events:none}
+.seal-glow,.seal-ring{position:absolute;inset:0;border-radius:50%;opacity:0}
+.seal-glow{background:radial-gradient(circle,rgba(255,226,150,.95) 0%,rgba(232,137,43,.55) 40%,rgba(232,137,43,0) 70%);transform:scale(1.6)}
+.seal-ring{border:2px solid #F3D27A;box-shadow:0 0 18px 4px rgba(243,210,122,.6)}
+.spark{position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.gate-flash{position:absolute;inset:0;z-index:10;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 50%,#FFFBEA 0%,#FFF3D4 50%,rgba(255,243,212,.9) 100%)}
+
+/* ================= 3. HERO (5.2) ================= */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;overflow:hidden;
+  padding:clamp(96px,16vw,150px) max(16px,env(safe-area-inset-right)) 96px max(16px,env(safe-area-inset-left));text-align:center;
+  background:radial-gradient(80% 60% at 50% 40%,#FFFBF2 0%,rgba(251,244,230,0) 70%)}
+.hero-bg{position:absolute;inset:-10% -10% -10% -10%;display:grid;place-items:center;pointer-events:none;will-change:transform}
+.hero-bg svg{width:min(150vmin,1100px);height:auto;opacity:.55;color:var(--gold)}
+.toran{position:absolute;top:0;left:0;width:100%;height:clamp(96px,15vw,150px);z-index:2;pointer-events:none}
+.arch{position:relative;z-index:1;width:min(92vw,660px);padding:clamp(92px,24vw,150px) clamp(18px,6vw,56px) clamp(44px,8vw,64px)}
+.arch>svg.frame{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.blessing{font:500 14px/1.4 var(--f-caps);letter-spacing:.24em;text-transform:uppercase;color:var(--sindoor);margin:0 0 4px}
+.kalash{width:44px;height:44px;margin:0 auto 12px;color:var(--gold)}
+.names{margin:6px 0 4px;font:400 clamp(48px,min(13.5vw,9vh),82px)/1.04 var(--f-script);color:var(--sindoor);text-wrap:balance}
+.names span{display:block}
+.names .amp{font-size:.6em;line-height:1.1;color:var(--marigold)}
+.subtitle{font:500 15px/1.4 var(--f-caps);letter-spacing:.3em;text-transform:uppercase;color:var(--ink);margin:14px 0 0}
+.hero-date{font:600 clamp(24px,6vw,32px)/1.2 var(--f-serif);color:var(--sindoor);margin:6px 0 26px;letter-spacing:.04em}
+.scroll-hint{position:absolute;z-index:3;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;min-height:44px;
+  font:500 14px/1 var(--f-caps);letter-spacing:.24em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.scroll-hint i{display:block;width:22px;height:34px;border:1.5px solid var(--gold);border-radius:12px;position:relative}
+.scroll-hint i::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--vermilion);animation:wheel 1.8s ease-in-out infinite}
+@keyframes wheel{0%{transform:translateY(0);opacity:1}70%{transform:translateY(10px);opacity:0}100%{opacity:0}}
+
+/* ================= 4. COUPLE (5.3) ================= */
+.couple-grid{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:center;max-width:920px;margin:0 auto}
+@media(min-width:760px){.couple-grid{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}}
+.person{text-align:center;background:var(--card) var(--noise);border-radius:220px 220px 14px 14px;padding:18px 18px 30px;
+  box-shadow:inset 0 0 0 1px var(--gold),inset 0 0 0 6px var(--card),inset 0 0 0 7px var(--gold-lt),0 22px 40px -28px rgba(110,20,20,.5)}
+.portrait{width:min(100%,300px);margin:0 auto}
+.person .label{font:500 14px/1.4 var(--f-caps);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:16px 0 0}
+.person h3{font:400 clamp(40px,10vw,54px)/1.1 var(--f-script);color:var(--sindoor);margin:4px 0 8px}
+.person p.bio{font:italic 500 18px/1.55 var(--f-serif);color:var(--muted);margin:0 auto;max-width:30ch}
+.amp-medal{width:76px;height:76px;margin:0 auto;border-radius:50%;display:grid;place-items:center;background:var(--sindoor);color:#F3D27A;
+  font:400 40px/1 var(--f-script);box-shadow:0 0 0 3px var(--sand),0 0 0 4px var(--gold)}
+
+/* ================= 5. COUNTDOWN (5.4) ================= */
+.cd-date{text-align:center;margin:-22px 0 30px;font:600 22px/1.4 var(--f-serif);color:#F7E3B5}
+.cd-date span{display:block;font:500 14px/1.4 var(--f-caps);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-lt);margin-top:4px}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,2.5vw,22px);max-width:720px;margin:0 auto}
+.cd div{text-align:center;padding:clamp(18px,4vw,30px) 4px clamp(12px,3vw,20px);border-radius:999px 999px 10px 10px;background:var(--card) var(--noise);
+  box-shadow:inset 0 0 0 1px var(--gold),inset 0 0 0 4px var(--card),inset 0 0 0 5px var(--gold-lt),0 16px 30px -18px rgba(0,0,0,.5)}
+.cd b{display:block;font:600 clamp(32px,9vw,58px)/1 var(--f-serif);color:var(--sindoor);font-variant-numeric:tabular-nums}
+.cd span{display:block;margin-top:8px;font:500 14px/1 var(--f-caps);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.married{display:none;text-align:center;font:400 clamp(56px,14vw,96px)/1.1 var(--f-script);color:#F7E3B5;margin:0}
+.is-married .cd{display:none}.is-married .married{display:block}
+
+/* ================= 6. VENUE (5.5) ================= */
+.venue-grid{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){.venue-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch}}
+.info{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:520px) and (max-width:859px){.info{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.icard{display:flex;gap:16px;align-items:flex-start;padding:20px 22px;border-radius:14px;background:var(--card) var(--noise);
+  box-shadow:inset 0 0 0 1px var(--gold-lt),0 14px 30px -24px rgba(110,20,20,.55)}
+@media(min-width:520px) and (max-width:859px){.icard{flex-direction:column;align-items:center;text-align:center}}
+.icard svg{width:40px;height:40px;flex:none;color:var(--vermilion)}
+.icard h3{font:500 14px/1.4 var(--f-caps);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 4px}
+.icard p{margin:0;font:600 20px/1.4 var(--f-serif);color:var(--ink)}
+.icard p small{display:block;font:500 17px/1.4 var(--f-serif);color:var(--muted)}
+.venue-actions{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-top:8px}
+.map-card{display:block;align-self:start;position:relative;border-radius:18px;overflow:hidden;text-decoration:none;background:var(--card);
+  box-shadow:inset 0 0 0 1px var(--gold),0 22px 40px -26px rgba(110,20,20,.6)}
+.map-card svg{width:100%;height:auto}
+.map-card .cap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 20px;border-top:1px solid var(--gold-lt);font:600 18px/1.3 var(--f-serif)}
+.map-card .cap span:last-child{font:500 14px/1.3 var(--f-caps);letter-spacing:.14em;text-transform:uppercase;color:var(--vermilion)}
+.pin-pulse{transform-box:fill-box;transform-origin:center;animation:pinPulse 2.4s ease-out infinite}
+@keyframes pinPulse{0%{transform:scale(.4);opacity:.8}100%{transform:scale(2.2);opacity:0}}
+
+/* ================= 7. EVENTS TIMELINE (5.6) ================= */
+.tl{list-style:none;margin:0 auto;padding:0;position:relative;max-width:900px}
+.tl::before{content:"";position:absolute;top:10px;bottom:10px;left:23px;width:2px;background:linear-gradient(var(--gold),var(--gold-lt) 50%,var(--gold))}
+.tl li{position:relative;padding-left:66px;margin-bottom:28px}
+.tl li:last-child{margin-bottom:0}
+.tl .num{position:absolute;left:0;top:18px;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;
+  font:600 18px/1 var(--f-caps);color:var(--card);background:linear-gradient(180deg,var(--vermilion),var(--sindoor));box-shadow:0 0 0 3px var(--sand),0 0 0 4px var(--gold)}
+.ev{position:relative;padding:24px 22px 22px;border-radius:16px;background:var(--card) var(--noise);
+  box-shadow:inset 0 0 0 1px var(--gold-lt),inset 0 0 0 5px var(--card),inset 0 0 0 6px rgba(201,162,74,.35),0 18px 34px -26px rgba(110,20,20,.6)}
+.ev-head{display:flex;align-items:center;gap:14px}
+.ev-head svg{width:48px;height:48px;flex:none;color:var(--marigold)}
+.ev h3{font:400 clamp(40px,10vw,52px)/1.05 var(--f-script);color:var(--sindoor);margin:0}
+.ev dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:14px 0 16px}
+.ev dt{font:500 14px/1.9 var(--f-caps);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.ev dd{margin:0;font:600 19px/1.6 var(--f-serif);color:var(--ink)}
+.dir{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:600 14px/1 var(--f-caps);letter-spacing:.14em;text-transform:uppercase;color:var(--vermilion);text-decoration:none;border-bottom:1px solid var(--gold-lt)}
+.dir:hover{border-color:var(--vermilion)}
+@media(min-width:880px){
+  .tl::before{left:50%;margin-left:-1px}
+  .tl li{width:50%;padding-left:0;padding-right:54px}
+  .tl li:nth-child(even){margin-left:50%;padding-right:0;padding-left:54px}
+  .tl .num{left:auto;right:-24px}
+  .tl li:nth-child(even) .num{right:auto;left:-24px}
+  .tl li{margin-bottom:-40px}
+  .tl li:last-child{margin-bottom:0}
+}
+
+/* calendar sheet + toast */
+#sheet{position:fixed;inset:0;z-index:55;display:grid;place-items:end center;background:rgba(36,10,8,.55);padding:16px}
+#sheet[hidden]{display:none}
+.sheet-card{width:min(100%,460px);background:var(--card) var(--noise);border-radius:18px;padding:22px 20px max(20px,env(safe-area-inset-bottom));box-shadow:inset 0 0 0 1px var(--gold),0 30px 60px -20px rgba(0,0,0,.5)}
+@media(min-width:600px){#sheet{place-items:center}}
+.sheet-card h3{font:400 40px/1.1 var(--f-script);color:var(--sindoor);margin:0 0 4px;text-align:center}
+.sheet-card p{margin:0 0 14px;text-align:center;color:var(--muted)}
+.sheet-card ul{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:10px}
+.sheet-card li a{display:flex;justify-content:space-between;align-items:center;min-height:48px;padding:10px 16px;border-radius:12px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--gold-lt);font:600 18px/1.3 var(--f-serif)}
+.sheet-card li a span{font:500 14px/1 var(--f-caps);letter-spacing:.12em;text-transform:uppercase;color:var(--vermilion)}
+.sheet-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+#toast{position:fixed;left:50%;bottom:max(84px,calc(env(safe-area-inset-bottom) + 72px));z-index:70;transform:translate(-50%,20px);opacity:0;pointer-events:none;transition:opacity .35s ease,transform .35s ease;
+  max-width:calc(100vw - 32px);padding:12px 20px;border-radius:999px;background:var(--sindoor);color:#F7E3B5;font:600 17px/1.3 var(--f-serif);box-shadow:0 0 0 1px var(--gold),0 16px 30px -12px rgba(0,0,0,.5);text-align:center}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ================= 9. COUPLE ILLUSTRATION + FOOTER (5.8) ================= */
+.together{padding-bottom:0}
+.together svg{width:min(100%,460px);margin:0 auto}
+.footer{text-align:center;padding-bottom:max(64px,calc(env(safe-area-inset-bottom) + 48px))}
+.footer .f-names{font:400 clamp(46px,12vw,84px)/1.08 var(--f-script);color:var(--card);margin:0;text-wrap:balance}
+.footer .f-names span{display:block}.footer .f-names .amp{font-size:.6em;line-height:1.2;color:#F3C26A}
+.f-date{font:600 24px/1.4 var(--f-serif);color:#F7E3B5;margin:12px 0 2px}
+.f-venue{font:500 14px/1.6 var(--f-caps);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-lt);margin:0}
+.f-msg{font:italic 500 21px/1.6 var(--f-serif);color:#FBEBD0;max-width:34ch;margin:8px auto 10px}
+.f-fam{font:500 18px/1.5 var(--f-serif);color:var(--gold-lt);margin:0 0 30px}
+.footer .orn{color:#E3BE62;margin:22px auto}
+.footer .btn{box-shadow:0 0 0 3px var(--sindoor),0 0 0 4px var(--gold),0 10px 24px -10px rgba(0,0,0,.6);background:linear-gradient(180deg,#F0A33C,#D4671F);color:#3B1308}
+
+
+/* ================= BACKGROUND MUSIC (song.mp3 beside this file) ================= */
+.music{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));z-index:9;width:54px;height:54px;border-radius:50%;border:0;cursor:pointer;
+  display:grid;place-items:center;color:var(--card);background:linear-gradient(180deg,var(--vermilion),var(--sindoor));
+  box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--gold),0 14px 30px -12px rgba(110,20,20,.7);opacity:0;transform:scale(.6);transition:opacity .5s ease,transform .5s ease}
+.music.on{opacity:1;transform:none}
+.music[hidden]{display:none}
+.music .eq{display:flex;align-items:flex-end;gap:3px;height:20px}
+.music .eq i{width:3.5px;height:100%;border-radius:2px;background:currentColor;transform-origin:bottom;animation:eq 1s ease-in-out infinite}
+.music .eq i:nth-child(2){animation-delay:-.3s}.music .eq i:nth-child(3){animation-delay:-.6s}.music .eq i:nth-child(4){animation-delay:-.45s}
+.music .off{display:none;width:22px;height:22px}
+.music.paused .eq{display:none}.music.paused .off{display:block}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.music{transition:none}.music .eq i{animation:none;transform:scaleY(.6)}}
+
+/* ================= 10. AMBIENT LAYERS (5.9 – 5.12) ================= */
+.flight{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+.flight svg{position:absolute;left:0;top:0}
+.plane{position:absolute;left:0;top:0;width:92px;height:44px;transform-origin:58px 22px;opacity:.6;will-change:transform}
+.petals,.glitter,.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.petals{z-index:5}.glitter{z-index:5}.sky{z-index:8}
+.petal{position:absolute;top:0;animation:fall linear infinite both;will-change:transform}
+@keyframes fall{from{transform:translate3d(0,-8vh,0)}to{transform:translate3d(0,108vh,0)}}
+.petal b{display:block;animation:sway ease-in-out infinite alternate}
+@keyframes sway{from{transform:translateX(-26px) rotate(-30deg) scale(var(--s,1))}to{transform:translateX(26px) rotate(60deg) scale(var(--s,1))}}
+.rose{width:13px;height:16px;border-radius:70% 30% 70% 30%/60% 60% 40% 40%;background:radial-gradient(circle at 30% 30%,#D9483E,#9E1F22 72%);opacity:.85}
+.mg{width:9px;height:12px;border-radius:50% 50% 45% 45%/65% 65% 35% 35%;background:linear-gradient(#F4A63A,#D9711A);opacity:.9}
+.tw{position:absolute;animation:tw ease-in-out infinite both}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:.85;transform:scale(1) rotate(45deg)}}
+#glow{position:fixed;inset:0;width:100%;height:100%;z-index:6;pointer-events:none}
+.lantern{position:absolute;bottom:-80px;width:44px;height:58px;border-radius:42% 42% 20% 20%/34% 34% 16% 16%;
+  background:radial-gradient(circle at 50% 72%,#FFF1C4 0%,#F6B54A 40%,#D2641F 100%);box-shadow:0 0 26px 10px rgba(246,181,74,.5)}
+.lantern::before{content:"";position:absolute;left:12%;right:12%;bottom:-4px;height:6px;border-radius:2px;background:#8E3A14}
+.lantern i{position:absolute;inset:0;border-radius:inherit;background:radial-gradient(circle at 50% 80%,rgba(255,255,220,.9),rgba(255,255,220,0) 60%);animation:flick .18s ease-in-out infinite alternate}
+@keyframes flick{from{opacity:.6}to{opacity:1}}
+
+/* ================= 11. REDUCED MOTION (5.14) ================= */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .petals,.glitter,#glow{display:none}
+  .scroll-hint i::after,.seal,.gate-hint,.pin-pulse,.lantern i{animation:none}
+  .ph img,.btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ SVG SPRITE: gradients, ornaments, icons, caricature heads ============ -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D27A"/><stop offset=".5" stop-color="#D4A63E"/><stop offset="1" stop-color="#A87A22"/></linearGradient>
+    <linearGradient id="gRust" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9472C"/><stop offset="1" stop-color="#A3301E"/></linearGradient>
+    <linearGradient id="gDupatta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F08A2E"/><stop offset=".55" stop-color="#E9A93C"/><stop offset="1" stop-color="#D4672A"/></linearGradient>
+    <linearGradient id="gIvory" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFDF7"/><stop offset="1" stop-color="#EFE4CF"/></linearGradient>
+    <radialGradient id="gArch" cx=".5" cy=".35" r=".75"><stop offset="0" stop-color="#FFF7E6"/><stop offset="1" stop-color="#F1DDB4"/></radialGradient>
+    <radialGradient id="gWax" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#C33A32"/><stop offset=".6" stop-color="#8E1B1B"/><stop offset="1" stop-color="#5E0F12"/></radialGradient>
+    <linearGradient id="gFlap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C221D"/><stop offset="1" stop-color="#B8322A"/></linearGradient>
+
+    <!-- ornament divider -->
+    <symbol id="orn" viewBox="0 0 260 26">
+      <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+        <path d="M4 13H96M164 13H256"/><path d="M60 13c10-7 22-7 32 0c-10 7-22 7-32 0zM168 13c10-7 22-7 32 0c-10 7-22 7-32 0z" stroke-width="1"/>
+        <path d="M130 2c6 5 6 17 0 22c-6-5-6-17 0-22zM104 13c8-6 18-6 26 0c-8 6-18 6-26 0zM130 13c8-6 18-6 26 0c-8 6-18 6-26 0z"/>
+      </g>
+      <circle cx="130" cy="13" r="2.6" fill="currentColor"/><circle cx="4" cy="13" r="2" fill="currentColor"/><circle cx="256" cy="13" r="2" fill="currentColor"/>
+    </symbol>
+    <!-- four-point sparkle -->
+    <symbol id="sparkle" viewBox="-10 -10 20 20"><path d="M0-10C1-2 2-1 10 0C2 1 1 2 0 10C-1 2-2 1-10 0C-2-1-1-2 0-10Z" fill="currentColor"/></symbol>
+    <!-- marigold flower + mango leaf -->
+    <symbol id="mg" viewBox="-10 -10 20 20"><circle r="9.5" fill="#E8892B"/><circle r="7.4" fill="none" stroke="#C96A16" stroke-width="3" stroke-dasharray="1.5 1.4"/><circle r="4.5" fill="#F2A03D"/><circle r="2.2" fill="#B5560F"/></symbol>
+    <symbol id="mg2" viewBox="-10 -10 20 20"><circle r="9.5" fill="#F2A93A"/><circle r="7.4" fill="none" stroke="#D9861F" stroke-width="3" stroke-dasharray="1.5 1.4"/><circle r="4.5" fill="#F7C25A"/><circle r="2.2" fill="#C9731A"/></symbol>
+    <symbol id="leaf" viewBox="-6 0 12 28"><path d="M0 0C7 7 7 19 0 28C-7 19-7 7 0 0Z" fill="#5E7A3A"/><path d="M0 3V25" stroke="#8FA65E" stroke-width=".8"/></symbol>
+    <!-- paisley (for embroidery) -->
+    <symbol id="paisley" viewBox="0 0 20 26"><path d="M10 25C3 25 1 18 3 13C5 7 12 4 15 1C14 6 19 9 18 16C17 21 14 25 10 25Z" fill="none" stroke="#E7C162" stroke-width="1.6"/><circle cx="10" cy="17" r="2.4" fill="#E7C162"/></symbol>
+
+    <!-- icons (line style, gold/vermilion) -->
+    <symbol id="ic-date" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="9" width="28" height="25" rx="4"/><path d="M6 16H34M13 5V12M27 5V12"/><path d="M20 21c2 2 2 5 0 7c-2-2-2-5 0-7z" fill="currentColor"/></g></symbol>
+    <symbol id="ic-time" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="20" cy="21" r="13"/><path d="M20 13V21L26 25M16 4H24M20 4V8"/></g></symbol>
+    <symbol id="ic-venue" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 36C12 26 8 20 8 15A12 12 0 0 1 32 15C32 20 28 26 20 36Z"/><path d="M14 18V14C14 11 17 9 20 7C23 9 26 11 26 14V18Z"/></g></symbol>
+    <symbol id="ic-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10H21M8 3V7M16 3V7M12 13V18M9.5 15.5H14.5"/></g></symbol>
+    <symbol id="ic-nav" viewBox="0 0 24 24"><path d="M3 11L21 3L13 21L11 13Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="ic-haldi" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 25H41C41 34 33 41 24 41C15 41 7 34 7 25Z"/><path d="M13 25C15 19 33 19 35 25" fill="currentColor" fill-opacity=".35"/><path d="M28 15C32 8 39 8 42 10C40 15 33 17 28 15ZM20 15C16 8 9 8 6 10C8 15 15 17 20 15Z"/><path d="M24 18V10"/></g></symbol>
+    <symbol id="ic-sangeet" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M9 15C6 22 6 28 9 35H39C42 28 42 22 39 15Z"/><ellipse cx="9" cy="25" rx="3" ry="10"/><ellipse cx="39" cy="25" rx="3" ry="10"/><path d="M11 16L17 34L24 16L31 34L37 16"/></g></symbol>
+    <symbol id="ic-baraat" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 32C8 20 15 13 24 13C33 13 40 20 40 32Z"/><path d="M8 32H40V36H8Z"/><path d="M11 26C19 21 28 30 38 23M13 20C20 17 27 24 35 18"/><path d="M26 13C28 7 33 3 38 2C36 7 32 10 28 13"/><circle cx="25" cy="15.5" r="2" fill="currentColor"/></g></symbol>
+    <symbol id="ic-reception" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 28C9 37 39 37 41 28Z"/><path d="M24 25C18 19 21 11 24 6C27 11 30 19 24 25Z" fill="currentColor" fill-opacity=".35"/><path d="M18 35L16 42H32L30 35"/></g></symbol>
+
+    <!-- ===== CARICATURE HEADS (drawn once, reused) ===== -->
+    <!-- Bride: long dark centre-parted hair, gold jhumkas, red bindi, warm smile -->
+    <symbol id="bride-head" viewBox="0 0 200 260">
+      <path d="M100 36C54 36 33 70 35 115C37 160 26 210 30 250C42 260 60 258 70 244L130 244C140 258 158 260 170 250C174 210 163 160 165 115C167 70 146 36 100 36Z" fill="#1F1513"/>
+      <path d="M150 70C160 100 160 150 156 220" fill="none" stroke="#3A2620" stroke-width="3" opacity=".7"/>
+      <path d="M50 80C42 110 42 160 46 220" fill="none" stroke="#3A2620" stroke-width="3" opacity=".6"/>
+      <rect x="84" y="150" width="32" height="78" fill="#D9A27F"/>
+      <ellipse cx="50" cy="115" rx="7.5" ry="11" fill="#E3AE89"/><ellipse cx="150" cy="115" rx="7.5" ry="11" fill="#E3AE89"/>
+      <ellipse cx="100" cy="110" rx="50" ry="57" fill="#EDBE9A"/>
+      <ellipse cx="100" cy="163" rx="22" ry="6" fill="#D9A27F" opacity=".55"/>
+      <!-- front hair swoops (centre parting) -->
+      <path d="M100 48C78 48 58 58 51 80C47 92 47 102 49 114C53 96 62 82 76 72C86 65 95 60 100 57Z" fill="#1F1513"/>
+      <path d="M100 48C122 48 142 58 149 80C153 92 153 102 151 114C147 96 138 82 124 72C114 65 105 60 100 57Z" fill="#1F1513"/>
+      <path d="M66 60C74 54 84 51 92 50" fill="none" stroke="#4A3229" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M100 40V56" stroke="#5A3D32" stroke-width="1.2"/>
+      <!-- brows, eyes -->
+      <path d="M69 91Q79 85 89 90M111 90Q121 85 131 91" fill="none" stroke="#2A1A16" stroke-width="2.6" stroke-linecap="round"/>
+      <ellipse cx="79" cy="106" rx="6" ry="7" fill="#2A1A16"/><ellipse cx="121" cy="106" rx="6" ry="7" fill="#2A1A16"/>
+      <circle cx="81.2" cy="103.4" r="2" fill="#fff"/><circle cx="123.2" cy="103.4" r="2" fill="#fff"/>
+      <path d="M71 103Q79 95 87.5 101M112.5 101Q121 95 129 103" fill="none" stroke="#2A1A16" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M70 101L67 98.5M130 101L133 98.5" stroke="#2A1A16" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- bindi, nose, smile, blush -->
+      <circle cx="100" cy="85" r="2.8" fill="#C0262D"/>
+      <path d="M98.5 112Q96 122 100 124.5Q103.5 124.5 104.5 122" fill="none" stroke="#C48766" stroke-width="2" stroke-linecap="round"/>
+      <path d="M83 133Q100 156 117 133Q100 139 83 133Z" fill="#7A2222"/>
+      <path d="M86 134.5Q100 140 114 134.5L112.5 138Q100 143.5 87.5 138Z" fill="#fff"/>
+      <path d="M83 133Q100 156 117 133" fill="none" stroke="#A3302C" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="69" cy="126" rx="9" ry="5" fill="#F08A7A" opacity=".35"/><ellipse cx="131" cy="126" rx="9" ry="5" fill="#F08A7A" opacity=".35"/>
+      <!-- gold jhumkas -->
+      <g stroke="#A87A22" stroke-width=".8">
+        <circle cx="49" cy="127" r="3.4" fill="#E7C162"/><path d="M40 143Q40 131 49 131Q58 131 58 143Z" fill="url(#gGold)"/><ellipse cx="49" cy="143" rx="9.6" ry="2.1" fill="#E7C162"/>
+        <circle cx="151" cy="127" r="3.4" fill="#E7C162"/><path d="M142 143Q142 131 151 131Q160 131 160 143Z" fill="url(#gGold)"/><ellipse cx="151" cy="143" rx="9.6" ry="2.1" fill="#E7C162"/>
+      </g>
+      <g fill="#FFF3D6"><circle cx="42" cy="147.5" r="1.8"/><circle cx="49" cy="148.5" r="1.8"/><circle cx="56" cy="147.5" r="1.8"/><circle cx="144" cy="147.5" r="1.8"/><circle cx="151" cy="148.5" r="1.8"/><circle cx="158" cy="147.5" r="1.8"/></g>
+    </symbol>
+
+    <!-- Groom: swept-up black hair, full trimmed beard + moustache, red tilak, broad smile -->
+    <symbol id="groom-head" viewBox="0 0 200 260">
+      <rect x="82" y="150" width="36" height="78" fill="#C1865F"/>
+      <ellipse cx="48" cy="116" rx="8" ry="12" fill="#CF9670"/><ellipse cx="152" cy="116" rx="8" ry="12" fill="#CF9670"/>
+      <ellipse cx="100" cy="112" rx="52" ry="58" fill="#D9A27C"/>
+      <!-- beard -->
+      <path d="M49 98C47 140 60 168 82 178C92 183 108 183 118 178C140 168 153 140 151 98L146 104C146 120 140 130 132 135C122 128 112 127 100 129C88 127 78 128 68 135C60 130 54 120 54 104Z" fill="#1C1311"/>
+      <path d="M62 150C70 162 80 170 92 174M138 150C130 162 120 170 108 174" fill="none" stroke="#3A2A24" stroke-width="1.5" stroke-linecap="round" opacity=".8"/>
+      <!-- hair -->
+      <path d="M46 108C40 74 52 48 76 38C92 28 122 26 140 36C158 46 162 72 154 108C152 94 148 84 142 78C138 70 130 66 118 64C104 66 86 64 72 70C60 76 54 88 50 104Z" fill="#1C1311"/>
+      <path d="M68 46C82 24 120 18 142 34C128 30 110 30 96 37C86 41 77 44 68 46Z" fill="#2E211C"/>
+      <path d="M78 48C92 38 112 36 130 40M84 56C98 48 116 48 134 52" fill="none" stroke="#3A2A24" stroke-width="2" stroke-linecap="round"/>
+      <!-- tilak -->
+      <path d="M100 70V87" stroke="#C0262D" stroke-width="3.6" stroke-linecap="round"/><circle cx="100" cy="90" r="1.8" fill="#E8892B"/>
+      <!-- brows, eyes -->
+      <path d="M65 95Q77 87 90 93M110 93Q123 87 135 95" fill="none" stroke="#1C1311" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="78" cy="106" rx="5.6" ry="6.2" fill="#1E1412"/><ellipse cx="122" cy="106" rx="5.6" ry="6.2" fill="#1E1412"/>
+      <circle cx="80" cy="103.6" r="1.8" fill="#fff"/><circle cx="124" cy="103.6" r="1.8" fill="#fff"/>
+      <path d="M70 113Q78 117 86 113M114 113Q122 117 130 113" fill="none" stroke="#B8795A" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- nose -->
+      <path d="M99 110Q95.5 121 101 124.5Q105 124.5 106.5 121.5" fill="none" stroke="#AE7252" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- moustache + smile -->
+      <path d="M78 134Q89 126 100 131Q111 126 122 134Q111 137.5 100 134.5Q89 137.5 78 134Z" fill="#1C1311"/>
+      <path d="M85 139Q100 155 115 139Z" fill="#6E2020"/>
+      <path d="M87.5 139.5Q100 145 112.5 139.5L111 143Q100 148 89 143Z" fill="#fff"/>
+      <ellipse cx="66" cy="124" rx="8" ry="4.5" fill="#E07A62" opacity=".25"/><ellipse cx="134" cy="124" rx="8" ry="4.5" fill="#E07A62" opacity=".25"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ======================= 5.1 OPENING ENVELOPE ======================= -->
+<div id="gate" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
+  <div class="gate-inner">
+    <p class="gate-blessing">Shree Ganeshaya Namah</p>
+    <div class="env" id="env">
+      <div class="env-back"></div>
+      <div class="env-card" id="envCard">
+        <span class="ec-mono">A&amp;A</span>
+        <span class="ec-names">Aishwarya Sharma &amp; Arpit Tiwari</span>
+        <span class="ec-sub">Wedding Invitation</span>
+      </div>
+      <svg class="env-pocket" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0L142 106L0 200Z" fill="#9A231E"/>
+        <path d="M300 0L158 106L300 200Z" fill="#9A231E"/>
+        <path d="M0 200L150 92L300 200Z" fill="#AA2C24"/>
+        <path d="M0 200L150 92L300 200" fill="none" stroke="#D9B65E" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+        <path d="M0 0L142 106M300 0L158 106" fill="none" stroke="#7A1715" stroke-width="1" vector-effect="non-scaling-stroke"/>
+      </svg>
+      <svg class="env-flap" id="envFlap" viewBox="0 0 300 124" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0H300L150 124Z" fill="url(#gFlap)"/>
+        <path d="M2 1L150 121L298 1" fill="none" stroke="#D9B65E" stroke-width="1.4" vector-effect="non-scaling-stroke"/>
+        <path d="M20 6L150 112L280 6" fill="none" stroke="#D9B65E" stroke-width=".8" stroke-dasharray="3 4" vector-effect="non-scaling-stroke" opacity=".7"/>
+      </svg>
+      <button class="seal" id="seal" type="button" aria-label="Open the invitation">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="44" fill="url(#gWax)"/>
+          <circle cx="50" cy="50" r="44" fill="none" stroke="#8E1B1B" stroke-width="8" stroke-dasharray="7 5" stroke-linecap="round"/>
+          <circle cx="50" cy="50" r="33" fill="none" stroke="#5E0F12" stroke-width="3" opacity=".6"/>
+          <circle cx="50" cy="50" r="31" fill="none" stroke="#E7C162" stroke-width="1.2" opacity=".85"/>
+          <text x="50" y="60" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="27" fill="#F3D27A">A&amp;A</text>
+        </svg>
+      </button>
+      <div class="seal-fx" id="sealFx"><span class="seal-glow"></span><span class="seal-ring"></span></div>
+    </div>
+    <p class="gate-hint">Tap the seal to open</p>
+  </div>
+  <div class="gate-flash"></div>
+</div>
+
+<div id="page">
+<!-- ======================= 5.9 PAPER-PLANE FLIGHT PATH ======================= -->
+<div class="flight" aria-hidden="true">
+  <svg id="flightSvg" width="0" height="0">
+    <defs><mask id="trailMask" maskUnits="userSpaceOnUse"><path id="fMask" fill="none" stroke="#fff" stroke-width="14"/></mask></defs>
+    <path id="fBase" fill="none" stroke="#C9A24A" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0 15" opacity=".4"/>
+    <path id="fTrail" fill="none" stroke="#E8892B" stroke-width="2" stroke-dasharray="12 9" opacity=".75" mask="url(#trailMask)"/>
+  </svg>
+  <svg class="plane" id="plane" viewBox="0 0 92 44">
+    <path d="M17 22L40 24" stroke="#C9A24A" stroke-width="1.2" stroke-dasharray="2 3"/>
+    <path d="M10 26C4 22 3 18 6 16.5C8 15.5 9.6 16.6 10 18C10.4 16.6 12 15.5 14 16.5C17 18 16 22 10 26Z" fill="#B8322A"/>
+    <path d="M90 22L26 4L44 22Z" fill="#FFFAF0" stroke="#B8322A" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M90 22L34 40L44 24Z" fill="#F3D9B0" stroke="#B8322A" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M90 22L44 22L40 30Z" fill="#B8322A"/>
+    <path d="M88 22L46 22" stroke="#C9A24A" stroke-width="1"/>
+  </svg>
+</div>
+
+<main>
+<!-- ======================= 5.2 HERO ======================= -->
+<section id="hero" class="hero" aria-label="Wedding invitation">
+  <div class="hero-bg" id="heroBg" aria-hidden="true"><svg id="mandala" viewBox="-200 -200 400 400"></svg></div>
+  <svg class="toran" id="toran" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+  <div class="arch">
+    <svg class="frame" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 100V34C0 22 14 15 28 11C38 8 46 4 50 0C54 4 62 8 72 11C86 15 100 22 100 34V100Z" fill="rgba(255,250,240,.72)" stroke="#C9A24A" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+      <path d="M2.5 97.5V35C2.5 25 15 18.5 28.5 14.5C38.5 11.5 45.5 7.5 50 3.6C54.5 7.5 61.5 11.5 71.5 14.5C85 18.5 97.5 25 97.5 35V97.5Z" fill="none" stroke="#E8D3A6" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <div style="position:relative">
+      <p class="blessing rv">Shree Ganeshaya Namah</p>
+      <svg class="kalash rv" viewBox="0 0 44 44" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M12 22C10 30 14 38 22 38C30 38 34 30 32 22Z"/><path d="M14 22H30M16 18H28L30 22M16 18L14 22"/><path d="M22 18C18 12 14 12 12 13C16 15 18 16 22 18ZM22 18C26 12 30 12 32 13C28 15 26 16 22 18ZM22 18V8"/><circle cx="22" cy="6" r="2.2" fill="currentColor"/><path d="M17 29H27" stroke-dasharray="1.5 2"/></g></svg>
+      <h1 class="names rv"><span>Aishwarya Sharma</span><span class="amp">&amp;</span><span>Arpit Tiwari</span></h1>
+      <p class="subtitle rv">Wedding Invitation</p>
+      <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
+      <p class="hero-date rv">12 December 2026</p>
+      <div class="rv"><a class="btn" href="#countdown">Save the Date</a></div>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#couple" aria-label="Scroll to continue"><i></i>Scroll</a>
+</section>
+
+<!-- ======================= 5.3 THE COUPLE ======================= -->
+<section id="couple" class="band sand" aria-labelledby="coupleTitle">
+  <div class="wrap">
+    <header class="sh rv"><p class="eyebrow">Two hearts, one journey</p><h2 id="coupleTitle">The Couple</h2><svg class="orn" aria-hidden="true"><use href="#orn"/></svg></header>
+    <div class="couple-grid">
+      <article class="person rv">
+        <svg class="portrait" viewBox="0 0 240 300" role="img" aria-label="Illustrated portrait of Aishwarya Sharma in a red anarkali with gold jhumkas">
+          <defs><clipPath id="clipBride"><path d="M8 300V120C8 70 50 40 90 28C104 24 114 16 120 6C126 16 136 24 150 28C190 40 232 70 232 120V300Z"/></clipPath></defs>
+          <path d="M8 300V120C8 70 50 40 90 28C104 24 114 16 120 6C126 16 136 24 150 28C190 40 232 70 232 120V300Z" fill="url(#gArch)"/>
+          <g clip-path="url(#clipBride)">
+            <g fill="none" stroke="#C9A24A" opacity=".35"><circle cx="120" cy="130" r="96"/><circle cx="120" cy="130" r="108" stroke-dasharray="2 6"/></g>
+            <use href="#bride-head" x="20" y="26" width="200" height="260"/>
+            <path d="M28 300C32 258 62 234 98 228Q120 237 142 228C178 234 208 258 212 300Z" fill="url(#gRust)"/>
+            <path d="M98 228Q120 237 142 228" fill="none" stroke="#E7C162" stroke-width="3"/>
+            <path d="M120 236C116.5 242 116.5 248 120 252C123.5 248 123.5 242 120 236Z" fill="#D9A27F"/>
+            <path d="M88 246V290H152V246" fill="none" stroke="#E7C162" stroke-width="5"/>
+            <path d="M93 250V285H147V250" fill="none" stroke="#FFF1C8" stroke-width="1.2" stroke-dasharray="2 3"/>
+            <use href="#paisley" x="98" y="260" width="14" height="19"/><use href="#paisley" x="128" y="260" width="14" height="19"/>
+            <path d="M148 230C180 234 204 258 212 300H184C178 270 166 248 146 238Z" fill="url(#gDupatta)"/>
+            <path d="M148 230C180 234 204 258 212 300" fill="none" stroke="#F3D27A" stroke-width="2.5"/>
+          </g>
+          <path d="M8 300V120C8 70 50 40 90 28C104 24 114 16 120 6C126 16 136 24 150 28C190 40 232 70 232 120V300Z" fill="none" stroke="#C9A24A" stroke-width="2"/>
+        </svg>
+        <p class="label">The Bride</p>
+        <h3>Aishwarya Sharma</h3>
+        <p class="bio">Grace in every smile and warmth in every word — the heart of every celebration.</p>
+      </article>
+      <div class="amp-medal rv" aria-hidden="true">&amp;</div>
+      <article class="person rv">
+        <svg class="portrait" viewBox="0 0 240 300" role="img" aria-label="Illustrated portrait of Arpit Tiwari in an ivory bandhgala with a red pocket square">
+          <defs><clipPath id="clipGroom"><path d="M8 300V120C8 70 50 40 90 28C104 24 114 16 120 6C126 16 136 24 150 28C190 40 232 70 232 120V300Z"/></clipPath></defs>
+          <path d="M8 300V120C8 70 50 40 90 28C104 24 114 16 120 6C126 16 136 24 150 28C190 40 232 70 232 120V300Z" fill="url(#gArch)"/>
+          <g clip-path="url(#clipGroom)">
+            <g fill="none" stroke="#C9A24A" opacity=".35"><circle cx="120" cy="130" r="96"/><circle cx="120" cy="130" r="108" stroke-dasharray="2 6"/></g>
+            <use href="#groom-head" x="20" y="24" width="200" height="260"/>
+            <path d="M24 300C28 260 58 236 96 230H144C182 236 212 260 216 300Z" fill="url(#gIvory)" stroke="#D6C6A6" stroke-width="1.5"/>
+            <path d="M96 220V233Q120 240 144 233V220Q120 227 96 220Z" fill="#FFFDF7" stroke="#D6C6A6" stroke-width="1.5"/>
+            <path d="M120 238V300" stroke="#E2D5BC" stroke-width="2"/>
+            <g fill="url(#gGold)" stroke="#A87A22" stroke-width=".8"><circle cx="120" cy="250" r="3.3"/><circle cx="120" cy="268" r="3.3"/><circle cx="120" cy="286" r="3.3"/></g>
+            <path d="M146 266H178" stroke="#D6C6A6" stroke-width="1.5"/>
+            <path d="M150 266L155 256L160 263L166 254L172 266Z" fill="#C0262D"/>
+          </g>
+          <path d="M8 300V120C8 70 50 40 90 28C104 24 114 16 120 6C126 16 136 24 150 28C190 40 232 70 232 120V300Z" fill="none" stroke="#C9A24A" stroke-width="2"/>
+        </svg>
+        <p class="label">The Groom</p>
+        <h3>Arpit Tiwari</h3>
+        <p class="bio">Steady, kind and always smiling — happiest with his favourite people around him.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 5.4 COUNTDOWN ======================= -->
+<section id="countdown" class="band deep" aria-labelledby="cdTitle">
+  <div class="wrap" id="cdWrap">
+    <header class="sh rv"><p class="eyebrow">Counting down to</p><h2 id="cdTitle">The Big Day</h2><svg class="orn" aria-hidden="true"><use href="#orn"/></svg></header>
+    <p class="cd-date rv">12 December 2026<span>Baraat · 6:00 PM</span></p>
+    <div class="cd rv" role="timer" aria-live="off">
+      <div><b id="cdD">--</b><span>Days</span></div>
+      <div><b id="cdH">--</b><span>Hours</span></div>
+      <div><b id="cdM">--</b><span>Minutes</span></div>
+      <div><b id="cdS">--</b><span>Seconds</span></div>
+    </div>
+    <p class="married">Just Married</p>
+  </div>
+</section>
+
+<!-- ======================= 5.5 VENUE DETAILS ======================= -->
+<section id="venue" class="band" aria-labelledby="venueTitle">
+  <div class="wrap">
+    <header class="sh rv"><p class="eyebrow">Where &amp; when</p><h2 id="venueTitle">The Venue</h2><svg class="orn" aria-hidden="true"><use href="#orn"/></svg></header>
+    <div class="venue-grid">
+      <div style="display:grid;gap:22px;align-content:start">
+        <div class="info">
+          <div class="icard rv"><svg aria-hidden="true"><use href="#ic-date"/></svg><div><h3>Date</h3><p>12 December 2026</p></div></div>
+          <div class="icard rv"><svg aria-hidden="true"><use href="#ic-time"/></svg><div><h3>Time</h3><p>6:00 PM<small>Baraat</small></p><p>8:30 PM<small>Reception</small></p></div></div>
+          <div class="icard rv"><svg aria-hidden="true"><use href="#ic-venue"/></svg><div><h3>Venue</h3><p>Red Queen<small>Dhimrapur Road, Raigarh</small></p></div></div>
+        </div>
+        <div class="venue-actions rv">
+          <button class="btn" type="button" id="calBtn"><svg aria-hidden="true"><use href="#ic-cal"/></svg>Add to Calendar</button>
+          <a class="btn ghost" href="https://maps.app.goo.gl/qAXw6X1NEfEATXX17" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ic-nav"/></svg>Get Directions</a>
+        </div>
+      </div>
+      <a class="map-card rv" href="https://maps.app.goo.gl/qAXw6X1NEfEATXX17" target="_blank" rel="noopener" aria-label="Open Red Queen in Google Maps">
+        <svg viewBox="0 0 400 260" aria-hidden="true">
+          <rect width="400" height="260" fill="#F3E3C3"/>
+          <g fill="#EAD5AA"><rect x="18" y="96" width="74" height="54" rx="6"/><rect x="170" y="160" width="62" height="70" rx="6"/><rect x="292" y="140" width="90" height="56" rx="6"/><rect x="190" y="20" width="56" height="44" rx="6"/><rect x="30" y="212" width="80" height="40" rx="6"/></g>
+          <g fill="#5E7A3A" opacity=".55"><circle cx="40" cy="34" r="9"/><circle cx="58" cy="44" r="7"/><circle cx="350" cy="230" r="9"/><circle cx="330" cy="240" r="6"/><circle cx="300" cy="40" r="8"/></g>
+          <g fill="none" stroke-linecap="round">
+            <path d="M-10 70C80 80 160 60 260 40C320 28 360 30 410 22" stroke="#D4B571" stroke-width="15"/>
+            <path d="M-10 70C80 80 160 60 260 40C320 28 360 30 410 22" stroke="#FFFAF0" stroke-width="11"/>
+            <path d="M126 -10C132 60 140 130 150 270" stroke="#D4B571" stroke-width="15"/>
+            <path d="M126 -10C132 60 140 130 150 270" stroke="#FFFAF0" stroke-width="11"/>
+            <path id="mainRoad" d="M-10 196C80 176 150 124 232 130C300 136 352 96 410 74" stroke="#C9A24A" stroke-width="24"/>
+            <path d="M-10 196C80 176 150 124 232 130C300 136 352 96 410 74" stroke="#FFFAF0" stroke-width="19"/>
+            <path d="M-10 196C80 176 150 124 232 130C300 136 352 96 410 74" stroke="#E8D3A6" stroke-width="1.5" stroke-dasharray="8 7"/>
+          </g>
+          <text font-family="Cinzel, Georgia, serif" font-size="10.5" letter-spacing="2" fill="#6B4A3A"><textPath href="#mainRoad" startOffset="6%">DHIMRAPUR ROAD</textPath></text>
+          <g transform="translate(366 216)"><circle r="16" fill="#FFFAF0" stroke="#C9A24A"/><path d="M0-12L4 0L0 12L-4 0Z" fill="#B8322A"/><text y="-19" text-anchor="middle" font-family="Cinzel, serif" font-size="10" fill="#6B4A3A">N</text></g>
+          <circle class="pin-pulse" cx="232" cy="130" r="14" fill="#E8892B" opacity=".5"/>
+          <ellipse cx="232" cy="131" rx="10" ry="3.5" fill="#3B1F14" opacity=".25"/>
+          <path d="M232 130C220 112 213 102 213 92A19 19 0 1 1 251 92C251 102 244 112 232 130Z" fill="#B8322A" stroke="#8E1B1B" stroke-width="1.5"/>
+          <circle cx="232" cy="92" r="7.5" fill="#FFFAF0"/>
+          <g transform="translate(258 66)"><rect width="118" height="36" rx="8" fill="#FFFAF0" stroke="#C9A24A" stroke-width="1.2"/><text x="59" y="23.5" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-weight="600" font-size="14" fill="#8E1B1B">Red Queen</text></g>
+        </svg>
+        <span class="cap"><span>Red Queen · Dhimrapur Road, Raigarh</span><span>Open in Maps →</span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 5.6 EVENTS TIMELINE ======================= -->
+<section id="events" class="band sand" aria-labelledby="evTitle">
+  <div class="wrap">
+    <header class="sh rv"><p class="eyebrow">Join us for</p><h2 id="evTitle">The Celebrations</h2><svg class="orn" aria-hidden="true"><use href="#orn"/></svg></header>
+    <ol class="tl">
+      <li class="rv"><span class="num" aria-hidden="true">1</span>
+        <article class="ev"><div class="ev-head"><svg aria-hidden="true"><use href="#ic-haldi"/></svg><h3>Haldi</h3></div>
+          <dl><dt>Date</dt><dd>11 Dec 2026</dd><dt>Day</dt><dd>Friday</dd><dt>Time</dt><dd>12:00 PM</dd><dt>Venue</dt><dd>Red Queen</dd></dl>
+          <a class="dir" href="https://maps.app.goo.gl/qAXw6X1NEfEATXX17" target="_blank" rel="noopener">Directions →</a></article></li>
+      <li class="rv"><span class="num" aria-hidden="true">2</span>
+        <article class="ev"><div class="ev-head"><svg aria-hidden="true"><use href="#ic-sangeet"/></svg><h3>Sangeet</h3></div>
+          <dl><dt>Date</dt><dd>11 Dec 2026</dd><dt>Day</dt><dd>Friday</dd><dt>Time</dt><dd>8:00 PM</dd><dt>Venue</dt><dd>Red Queen</dd></dl>
+          <a class="dir" href="https://maps.app.goo.gl/qAXw6X1NEfEATXX17" target="_blank" rel="noopener">Directions →</a></article></li>
+      <li class="rv"><span class="num" aria-hidden="true">3</span>
+        <article class="ev"><div class="ev-head"><svg aria-hidden="true"><use href="#ic-baraat"/></svg><h3>Baraat</h3></div>
+          <dl><dt>Date</dt><dd>12 Dec 2026</dd><dt>Day</dt><dd>Sat</dd><dt>Time</dt><dd>6:00 PM</dd><dt>Venue</dt><dd>Red Queen</dd></dl>
+          <a class="dir" href="https://maps.app.goo.gl/qAXw6X1NEfEATXX17" target="_blank" rel="noopener">Directions →</a></article></li>
+      <li class="rv"><span class="num" aria-hidden="true">4</span>
+        <article class="ev"><div class="ev-head"><svg aria-hidden="true"><use href="#ic-reception"/></svg><h3>Reception</h3></div>
+          <dl><dt>Date</dt><dd>12 Dec 2026</dd><dt>Day</dt><dd>Sat</dd><dt>Time</dt><dd>8:30 PM</dd><dt>Venue</dt><dd>Red Queen</dd></dl>
+          <a class="dir" href="https://maps.app.goo.gl/qAXw6X1NEfEATXX17" target="_blank" rel="noopener">Directions →</a></article></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================= COUPLE ILLUSTRATION ======================= -->
+<section class="band together" aria-label="Illustration of the couple">
+  <svg class="rv" id="togetherSvg" viewBox="0 0 420 520" role="img" aria-label="Illustration of Aishwarya and Arpit holding hands under a marigold arch">
+    <g id="archFlowers"></g>
+    <ellipse cx="210" cy="498" rx="150" ry="10" fill="#3B1F14" opacity=".12"/>
+    <g transform="translate(0 50)">
+      <!-- bride -->
+      <use href="#bride-head" x="40" y="30" width="144" height="187.2"/>
+      <path d="M82 238C62 300 44 370 32 428Q112 446 192 428C180 370 162 300 142 238Z" fill="url(#gRust)"/>
+      <g fill="none" stroke-linecap="round" stroke-width="1.3"><path d="M98 242C92 320 80 380 66 434M112 242V440M126 242C132 320 144 380 158 434" stroke="#8E2617" opacity=".45"/><path d="M90 242C80 320 66 380 50 430M134 242C144 320 158 380 174 430" stroke="#D2593B" opacity=".6"/></g>
+      <path d="M32 428Q112 446 192 428" fill="none" stroke="#E7C162" stroke-width="5"/>
+      <path d="M36 420Q112 437 188 420" fill="none" stroke="#E7C162" stroke-width="1.2" stroke-dasharray="2 3"/>
+      <ellipse cx="98" cy="438" rx="9" ry="4.5" fill="#EDBE9A" stroke="#B8322A"/><ellipse cx="126" cy="438" rx="9" ry="4.5" fill="#EDBE9A" stroke="#B8322A"/>
+      <path d="M80 172C78 190 80 214 82 236H142C144 214 146 190 144 172Q112 162 80 172Z" fill="url(#gRust)"/>
+      <path d="M112 168C109 173 109 178 112 181C115 178 115 173 112 168Z" fill="#D9A27F"/>
+      <path d="M84 170Q112 178 140 170" fill="none" stroke="#E7C162" stroke-width="2.5"/>
+      <path d="M93 176V222H131V176" fill="none" stroke="#E7C162" stroke-width="3.5"/>
+      <use href="#paisley" x="98" y="198" width="10" height="13"/><use href="#paisley" x="116" y="198" width="10" height="13"/>
+      <rect x="80" y="232" width="64" height="7" rx="2" fill="url(#gGold)"/>
+      <g fill="#E7C162"><circle cx="86" cy="243" r="1.6"/><circle cx="94" cy="243" r="1.6"/><circle cx="102" cy="243" r="1.6"/><circle cx="110" cy="243" r="1.6"/><circle cx="118" cy="243" r="1.6"/><circle cx="126" cy="243" r="1.6"/><circle cx="134" cy="243" r="1.6"/></g>
+      <path d="M80 174C66 220 58 300 56 380L72 384C74 300 80 230 92 196Z" fill="url(#gDupatta)"/>
+      <path d="M140 172C156 190 166 220 170 270C172 300 170 330 168 350L156 352C156 300 150 240 134 196Z" fill="url(#gDupatta)"/>
+      <path d="M56 380L72 384M156 352L168 350" stroke="#F3D27A" stroke-width="3"/>
+      <path d="M84 178C70 200 66 230 68 262" fill="none" stroke="#B8402A" stroke-width="13" stroke-linecap="round"/>
+      <path d="M62 240L74 242M62 247L74 249M62 254L74 256" stroke="#E7C162" stroke-width="1.6"/>
+      <circle cx="68" cy="268" r="7" fill="#EDBE9A"/><circle cx="68" cy="268" r="3" fill="#A0522D" opacity=".45"/>
+      <path d="M140 178C160 196 182 228 198 258" fill="none" stroke="#B8402A" stroke-width="13" stroke-linecap="round"/>
+      <path d="M186 240L196 234M190 246L200 240" stroke="#E7C162" stroke-width="1.6"/>
+      <!-- groom -->
+      <use href="#groom-head" x="210" y="12" width="150" height="195"/>
+      <path d="M246 298L244 436H280L284 322H286L290 436H326L324 298Z" fill="#211B1E"/>
+      <path d="M262 304V432M308 304V432" stroke="#3A3236" stroke-width="1.2"/>
+      <ellipse cx="262" cy="440" rx="13" ry="5" fill="#D9A27C"/><ellipse cx="308" cy="440" rx="13" ry="5" fill="#D9A27C"/>
+      <path d="M248 160C242 176 240 200 240 300H330C330 200 328 176 322 160Q285 150 248 160Z" fill="url(#gIvory)" stroke="#D6C6A6" stroke-width="1.5"/>
+      <path d="M272 150V162Q285 167 298 162V150Q285 155 272 150Z" fill="#FFFDF7" stroke="#D6C6A6" stroke-width="1.2"/>
+      <path d="M285 166V300" stroke="#E2D5BC" stroke-width="1.8"/>
+      <g fill="url(#gGold)" stroke="#A87A22" stroke-width=".6"><circle cx="285" cy="180" r="2.6"/><circle cx="285" cy="202" r="2.6"/><circle cx="285" cy="224" r="2.6"/><circle cx="285" cy="246" r="2.6"/><circle cx="285" cy="268" r="2.6"/></g>
+      <path d="M296 196H318" stroke="#D6C6A6" stroke-width="1.2"/><path d="M299 196L303 188L307 194L311 187L315 196Z" fill="#C0262D"/>
+      <path d="M250 166C236 190 222 226 212 256" fill="none" stroke="#D6C6A6" stroke-width="19" stroke-linecap="round"/>
+      <path d="M250 166C236 190 222 226 212 256" fill="none" stroke="#FBF7EE" stroke-width="16" stroke-linecap="round"/>
+      <path d="M320 166C330 196 334 236 330 284" fill="none" stroke="#D6C6A6" stroke-width="19" stroke-linecap="round"/>
+      <path d="M320 166C330 196 334 236 330 284" fill="none" stroke="#FBF7EE" stroke-width="16" stroke-linecap="round"/>
+      <rect x="323" y="270" width="14" height="9" rx="2.5" fill="#C9CDD2" stroke="#7D8590"/>
+      <!-- joined hands -->
+      <circle cx="210" cy="262" r="7.5" fill="#D9A27C"/><circle cx="201" cy="265" r="7" fill="#EDBE9A"/>
+    </g>
+  </svg>
+</section>
+</main>
+
+<!-- ======================= 5.8 FOOTER ======================= -->
+<footer id="footer" class="band deep footer">
+  <div class="wrap">
+    <p class="f-names rv"><span>Aishwarya Sharma</span><span class="amp">&amp;</span><span>Arpit Tiwari</span></p>
+    <p class="f-date rv">12 December 2026</p>
+    <p class="f-venue rv">Red Queen · Dhimrapur Road, Raigarh</p>
+    <svg class="orn rv" aria-hidden="true"><use href="#orn"/></svg>
+    <p class="f-msg rv">Your presence and blessings will make our celebration complete. We can’t wait to celebrate with you.</p>
+    <p class="f-fam rv">With love, the Tiwari and Sharma families</p>
+    <div class="rv"><button class="btn" type="button" id="lanternBtn">Release a Wish Lantern</button></div>
+  </div>
+</footer>
+</div><!-- /#page -->
+
+<!-- ======================= OVERLAYS ======================= -->
+<div class="petals" id="petals" aria-hidden="true"></div>
+<div class="glitter" id="glitter" aria-hidden="true"></div>
+<canvas id="glow" aria-hidden="true"></canvas>
+<div class="sky" id="sky" aria-hidden="true"></div>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="sheet-card">
+    <h3 id="sheetTitle">Add to Calendar</h3>
+    <p>Save each function to Google Calendar, or download one calendar file with all of them.</p>
+    <ul id="gcalList"></ul>
+    <div class="sheet-row"><button class="btn" type="button" id="icsBtn">Download .ics</button><button class="btn ghost" type="button" id="sheetClose">Close</button></div>
+  </div>
+</div>
+<audio id="bgm" src="song.mp3" loop preload="auto"></audio>
+<button class="music" id="music" type="button" aria-label="Pause music" aria-pressed="true" hidden>
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="currentColor"/><circle cx="16.5" cy="16" r="2.5" fill="currentColor"/><path d="M3 3L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+/* ================= JS 0. HELPERS & DATA ================= */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = document.documentElement;
+const page = $('#page');
+const rand = (a, b) => a + Math.random() * (b - a);
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+const MAPS = 'https://maps.app.goo.gl/qAXw6X1NEfEATXX17';
+const COUPLE = 'Aishwarya Sharma & Arpit Tiwari';
+const VENUE = 'Red Queen';
+const ADDRESS = 'Dhimrapur Road, Raigarh';
+/* Functions exactly as given; iso = date + time at fixed IST (+05:30) */
+const EVENTS = [
+  { name: 'Haldi',     date: '11 Dec 2026', day: 'Friday', time: '12:00 PM', iso: '2026-12-11T12:00:00+05:30' },
+  { name: 'Sangeet',   date: '11 Dec 2026', day: 'Friday', time: '8:00 PM',  iso: '2026-12-11T20:00:00+05:30' },
+  { name: 'Baraat',    date: '12 Dec 2026', day: 'Sat',    time: '6:00 PM',  iso: '2026-12-12T18:00:00+05:30' },
+  { name: 'Reception', date: '12 Dec 2026', day: 'Sat',    time: '8:30 PM',  iso: '2026-12-12T20:30:00+05:30' }
+];
+/* Countdown target: main date 12 December 2026 — no time was given, so the Baraat (6:00 PM IST) is used */
+const TARGET = new Date('2026-12-12T18:00:00+05:30').getTime();
+
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 3200); }
+
+/* ================= JS 1. DRAWN ORNAMENTS (toran, mandala, marigold arch) ================= */
+(function drawToran() {
+  const W = 1200; let s = '<path d="M0 6H1200" stroke="#C9A24A" stroke-width="1.5"/>';
+  for (let x = 12; x < W; x += 30) s += `<use href="#leaf" x="${x - 5}" y="4" width="10" height="${x % 60 ? 22 : 28}"/>`;
+  const swags = 6, sw = W / swags, sag = 52;
+  for (let i = 0; i < swags; i++) {
+    const xa = i * sw, xb = xa + sw, xm = xa + sw / 2;
+    for (let t = 0; t <= 1.0001; t += 1 / 16) {
+      const x = (1 - t) * (1 - t) * xa + 2 * (1 - t) * t * xm + t * t * xb;
+      const y = (1 - t) * (1 - t) * 10 + 2 * (1 - t) * t * (10 + 2 * sag) + t * t * 10;
+      const r = 9 + (Math.round(t * 16) % 2) * 2;
+      s += `<use href="#${Math.round(t * 16) % 2 ? 'mg' : 'mg2'}" x="${(x - r).toFixed(1)}" y="${(y - r).toFixed(1)}" width="${r * 2}" height="${r * 2}"/>`;
+    }
+    if (i > 0) { // hanging strand at each junction
+      for (let k = 0; k < 4; k++) s += `<use href="#${k % 2 ? 'mg2' : 'mg'}" x="${xa - 8}" y="${18 + k * 17}" width="16" height="16"/>`;
+      s += `<use href="#leaf" x="${xa - 6}" y="${86}" width="12" height="30"/>`;
+    }
+  }
+  $('#toran').innerHTML = s;
+})();
+
+(function drawMandala() {
+  let m = '<g fill="none" stroke="currentColor" stroke-width="1">';
+  for (let i = 0; i < 24; i++) m += `<ellipse cx="0" cy="-150" rx="10" ry="32" transform="rotate(${i * 15})"/>`;
+  for (let i = 0; i < 16; i++) m += `<path d="M0-58C18-78 18-108 0-128C-18-108-18-78 0-58Z" transform="rotate(${i * 22.5})"/>`;
+  for (let i = 0; i < 12; i++) m += `<path d="M0-8C8-20 8-30 0-40C-8-30-8-20 0-8Z" transform="rotate(${i * 30})"/>`;
+  m += '<circle r="48"/><circle r="54" stroke-dasharray="2 5"/><circle r="134"/><circle r="186"/><circle r="196" stroke-dasharray="1 6"/></g><g fill="currentColor">';
+  for (let i = 0; i < 48; i++) m += `<circle cx="0" cy="-176" r="2.4" transform="rotate(${i * 7.5})"/>`;
+  $('#mandala').innerHTML = m + '</g>';
+})();
+
+(function drawArch() {
+  const cx = 210, cy = 500, rx = 195, ry = 450; let s = '', acc = 0, px = null, py = null, k = 0;
+  s += `<path d="M${cx - rx} ${cy}A${rx} ${ry} 0 0 1 ${cx + rx} ${cy}" fill="none" stroke="#C9A24A" stroke-width="1.5"/>`;
+  for (let t = Math.PI; t <= 2 * Math.PI + 1e-6; t += 0.004) {
+    const x = cx + rx * Math.cos(t), y = cy + ry * Math.sin(t);
+    if (px !== null) acc += Math.hypot(x - px, y - py);
+    px = x; py = y;
+    if (acc >= 15 || k === 0) {
+      acc = 0; k++;
+      if (k % 3 === 0) { const ang = Math.atan2(y - cy, x - cx) * 180 / Math.PI - 90; s += `<use href="#leaf" x="-5" y="4" width="10" height="20" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${ang.toFixed(1)})"/>`; }
+      s += `<use href="#${k % 2 ? 'mg' : 'mg2'}" x="${(x - 9).toFixed(1)}" y="${(y - 9).toFixed(1)}" width="18" height="18"/>`;
+    }
+  }
+  $('#archFlowers').innerHTML = s;
+})();
+
+/* ================= JS 2. OPENING REVEAL (5.1) ================= */
+const gate = $('#gate'), seal = $('#seal');
+let opened = false;
+page.inert = true;
+window.scrollTo(0, 0);
+requestAnimationFrame(() => { try { seal.focus({ preventScroll: true }); } catch (e) {} });
+
+function finishOpen() {
+  gate.remove();
+  root.classList.remove('locked');
+  page.inert = false;
+  initReveal();
+  startAmbient();
+  onFrame();
+  if (musicOK) $('#music').classList.add('on');
+}
+function openGate() {
+  if (opened) return; opened = true;
+  startMusic();
+  if (RM || !Element.prototype.animate) { finishOpen(); return; }
+  seal.style.animation = 'none';
+  const fx = $('#sealFx'), glow = $('.seal-glow', fx), ring = $('.seal-ring', fx), flap = $('#envFlap'), card = $('#envCard'), flash = $('.gate-flash');
+  glow.animate([{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'scale(1.7)' }, { opacity: 0, transform: 'scale(2.2)' }], { duration: 900, easing: 'ease-out', fill: 'forwards' });
+  ring.animate([{ opacity: .95, transform: 'scale(.5)' }, { opacity: 0, transform: 'scale(7)' }], { duration: 950, delay: 160, easing: 'cubic-bezier(.2,.7,.3,1)', fill: 'both' });
+  seal.animate([{ transform: 'translate(-50%,-50%) scale(1)', opacity: 1 }, { transform: 'translate(-50%,-50%) scale(1.15)', opacity: 1, offset: .4 }, { transform: 'translate(-50%,-50%) scale(.3)', opacity: 0 }], { duration: 620, delay: 120, easing: 'ease-in', fill: 'forwards' });
+  flap.animate([{ transform: 'rotateX(0deg)' }, { transform: 'rotateX(180deg)' }], { duration: 680, delay: 420, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'forwards' });
+  setTimeout(() => { flap.style.zIndex = 1; }, 760);
+  setTimeout(() => burst(fx), 520);
+  card.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(-56%)' }], { duration: 640, delay: 940, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'forwards' });
+  flash.animate([{ opacity: 0 }, { opacity: .95, offset: .45 }, { opacity: .95, offset: .6 }, { opacity: 0 }], { duration: 760, delay: 1420, fill: 'forwards' });
+  gate.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 420, delay: 1700, fill: 'forwards' }).onfinish = finishOpen;
+}
+function burst(host) {
+  const cols = ['#F3D27A', '#FFF6DA', '#E8892B', '#E7C162', '#FFFFFF'];
+  for (let i = 0; i < 40; i++) {
+    const p = document.createElement('span'); p.className = 'spark';
+    const sz = rand(5, 11); p.style.width = p.style.height = sz + 'px'; p.style.background = cols[i % cols.length];
+    host.appendChild(p);
+    const a = rand(0, Math.PI * 2), d = rand(60, 190);
+    p.animate([{ transform: 'translate(0,0) scale(1) rotate(0)', opacity: 1 }, { transform: `translate(${Math.cos(a) * d}px,${Math.sin(a) * d}px) scale(.2) rotate(${rand(90, 270)}deg)`, opacity: 0 }],
+      { duration: rand(800, 1300), easing: 'cubic-bezier(.1,.7,.3,1)', fill: 'forwards' });
+  }
+}
+seal.addEventListener('click', openGate);
+document.addEventListener('keydown', e => {
+  if (!opened && (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar')) { e.preventDefault(); openGate(); }
+});
+
+
+/* ================= BACKGROUND MUSIC ================= */
+const bgm = $('#bgm'), musicBtn = $('#music');
+let musicOK = true, wantMusic = true;
+bgm.addEventListener('error', () => { musicOK = false; musicBtn.hidden = true; });
+bgm.addEventListener('canplay', () => { musicBtn.hidden = false; }, { once: true });
+function fadeIn() { bgm.volume = 0; let v = 0; const t = setInterval(() => { v = Math.min(.85, v + .05); bgm.volume = v; if (v >= .85) clearInterval(t); }, 120); }
+function startMusic() { if (!musicOK) return; const pr = bgm.play(); fadeIn(); if (pr) pr.then(setPlaying).catch(() => setPaused()); }
+function setPlaying() { musicBtn.classList.remove('paused'); musicBtn.setAttribute('aria-pressed', 'true'); musicBtn.setAttribute('aria-label', 'Pause music'); }
+function setPaused() { musicBtn.classList.add('paused'); musicBtn.setAttribute('aria-pressed', 'false'); musicBtn.setAttribute('aria-label', 'Play music'); }
+musicBtn.addEventListener('click', () => {
+  if (bgm.paused) { wantMusic = true; bgm.play().then(setPlaying).catch(() => {}); }
+  else { wantMusic = false; bgm.pause(); setPaused(); }
+});
+// pause when the guest switches away, resume when they come back
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) bgm.pause();
+  else if (wantMusic && opened && musicOK) bgm.play().then(setPlaying).catch(() => {});
+});
+
+/* ================= JS 3. SCROLL REVEAL (5.13) ================= */
+// stagger siblings
+const groups = new Map();
+$$('.rv').forEach(el => { const p = el.parentElement; const n = groups.get(p) || 0; groups.set(p, n + 1); el.style.setProperty('--d', Math.min(n * 0.1, 0.6) + 's'); });
+function initReveal() {
+  const els = $$('.rv');
+  if (RM || !('IntersectionObserver' in window)) { els.forEach(e => e.classList.add('in')); return; }
+  const revealIO = new IntersectionObserver(ents => ents.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); revealIO.unobserve(en.target); } }), { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+  els.forEach(e => revealIO.observe(e));
+}
+
+/* ================= JS 4. COUNTDOWN (5.4) — fixed +05:30 offset ================= */
+(function countdown() {
+  const els = { d: $('#cdD'), h: $('#cdH'), m: $('#cdM'), s: $('#cdS') }, wrap = $('#cdWrap');
+  const pad = n => String(n).padStart(2, '0');
+  let timer;
+  function tick() {
+    const ms = TARGET - Date.now();
+    if (ms <= 0) { wrap.classList.add('is-married'); clearInterval(timer); return; }
+    const t = Math.floor(ms / 1000);
+    els.d.textContent = pad(Math.floor(t / 86400));
+    els.h.textContent = pad(Math.floor(t % 86400 / 3600));
+    els.m.textContent = pad(Math.floor(t % 3600 / 60));
+    els.s.textContent = pad(t % 60);
+  }
+  tick(); timer = setInterval(tick, 1000);
+})();
+
+/* ================= JS 5. CALENDAR (.ics with every function) ================= */
+const utc = iso => new Date(iso).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+function buildICS() {
+  const esc = s => s.replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1');
+  const stamp = utc(new Date().toISOString());
+  const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Aishwarya and Arpit//Wedding Invitation//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH'];
+  EVENTS.forEach(ev => {
+    L.push('BEGIN:VEVENT', `UID:${ev.name.toLowerCase()}-${utc(ev.iso)}@aishwarya-arpit-wedding`, `DTSTAMP:${stamp}`, `DTSTART:${utc(ev.iso)}`,
+      `SUMMARY:${esc(ev.name + ' · ' + COUPLE)}`, `LOCATION:${esc(VENUE + ', ' + ADDRESS)}`,
+      `DESCRIPTION:${esc(ev.name + ' · ' + ev.date + ' · ' + ev.day + ' · ' + ev.time + ' · ' + VENUE + ' · Directions: ' + MAPS)}`, `URL:${MAPS}`, 'END:VEVENT');
+  });
+  L.push('END:VCALENDAR');
+  return L.join('\r\n');
+}
+function downloadICS() {
+  const blob = new Blob([buildICS()], { type: 'text/calendar;charset=utf-8' });
+  const url = URL.createObjectURL(blob), a = document.createElement('a');
+  a.href = url; a.download = 'Aishwarya-Arpit-Wedding.ics'; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+  toast('Calendar file downloaded — open it to add all four functions.');
+}
+const framed = (() => { try { return window.self !== window.top; } catch (e) { return true; } })();
+const sheet = $('#sheet');
+$('#gcalList').innerHTML = EVENTS.map(ev => {
+  const q = new URLSearchParams({ action: 'TEMPLATE', text: `${ev.name} · ${COUPLE}`, dates: `${utc(ev.iso)}/${utc(ev.iso)}`, location: `${VENUE}, ${ADDRESS}`, details: `Directions: ${MAPS}` });
+  return `<li><a href="https://calendar.google.com/calendar/render?${q}" target="_blank" rel="noopener">${ev.name} · ${ev.date}<span>Google →</span></a></li>`;
+}).join('');
+let sheetReturn = null;
+function closeSheet() { sheet.hidden = true; page.inert = false; if (sheetReturn) sheetReturn.focus(); }
+$('#calBtn').addEventListener('click', e => {
+  // Inside an embedded preview, browser downloads are often blocked: offer Google Calendar links too.
+  if (framed) { sheetReturn = e.currentTarget; sheet.hidden = false; page.inert = true; $('#icsBtn').focus(); }
+  else downloadICS();
+});
+$('#icsBtn').addEventListener('click', downloadICS);
+// In Claude's artifact viewer file downloads are blocked, so only the Google Calendar links are offered there.
+if (window.claude) { $('#icsBtn').hidden = true; $('#sheet p').textContent = 'Save each function to your Google Calendar.'; }
+$('#sheetClose').addEventListener('click', closeSheet);
+sheet.addEventListener('click', e => { if (e.target === sheet) closeSheet(); });
+
+/* ================= JS 6. ESCAPE CLOSES THE CALENDAR SHEET ================= */
+document.addEventListener('keydown', e => { if (!sheet.hidden && e.key === 'Escape') closeSheet(); });
+
+/* ================= JS 7. PAPER-PLANE FLIGHT PATH (5.9) ================= */
+const fSvg = $('#flightSvg'), fBase = $('#fBase'), fTrail = $('#fTrail'), fMask = $('#fMask'), plane = $('#plane');
+const fl = { n: 0, xs: null, ys: null, ls: null, total: 0 };
+function buildFlight() {
+  const W = page.clientWidth, H = page.offsetHeight, vh = innerHeight;
+  if (!W || !H) return;
+  fSvg.setAttribute('width', W); fSvg.setAttribute('height', H); fSvg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const mask = $('#trailMask'); mask.setAttribute('x', 0); mask.setAttribute('y', 0); mask.setAttribute('width', W); mask.setAttribute('height', H);
+  const y0 = vh * 0.14, y1 = H - 30;
+  const segs = Math.max(2, Math.round((y1 - y0) / Math.max(vh * 0.95, 560)));
+  const step = (y1 - y0) / segs;
+  const pts = [[W * 0.5, y0]];
+  for (let i = 1; i <= segs; i++) pts.push([W * (i % 2 ? 0.9 : 0.1), y0 + step * i]);
+  let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+  for (let i = 1; i < pts.length; i++) {
+    const [ax, ay] = pts[i - 1], [bx, by] = pts[i];
+    d += `C${ax.toFixed(1)} ${(ay + step * 0.55).toFixed(1)} ${bx.toFixed(1)} ${(by - step * 0.55).toFixed(1)} ${bx.toFixed(1)} ${by.toFixed(1)}`;
+  }
+  fBase.setAttribute('d', d); fTrail.setAttribute('d', d); fMask.setAttribute('d', d);
+  const total = fBase.getTotalLength(), N = Math.ceil(total / 5) + 1;
+  fl.xs = new Float32Array(N); fl.ys = new Float32Array(N); fl.ls = new Float32Array(N);
+  let maxY = -Infinity;
+  for (let i = 0; i < N; i++) {
+    const l = Math.min(total, i * 5), p = fBase.getPointAtLength(l);
+    maxY = Math.max(maxY, p.y); // keep monotonic for binary search
+    fl.xs[i] = p.x; fl.ys[i] = maxY; fl.ls[i] = l;
+  }
+  fl.n = N; fl.total = total;
+}
+function updatePlane(sy) {
+  if (!fl.n) return;
+  const target = sy + innerHeight * 0.42; const ys = fl.ys;
+  let lo = 0, hi = fl.n - 1;
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (ys[mid] < target) lo = mid + 1; else hi = mid; }
+  const i = Math.min(Math.max(lo, 0), fl.n - 1);
+  const a = Math.max(0, i - 2), b = Math.min(fl.n - 1, i + 2);
+  const ang = Math.atan2(ys[b] - ys[a], fl.xs[b] - fl.xs[a]);
+  plane.style.transform = `translate3d(${(fl.xs[i] - 58).toFixed(1)}px,${(ys[i] - 22).toFixed(1)}px,0) rotate(${ang.toFixed(3)}rad)`;
+  fMask.style.strokeDasharray = `${fl.ls[i].toFixed(1)} ${(fl.total + 40).toFixed(1)}`;
+}
+let flightT;
+const flightRO = new ResizeObserver(() => { clearTimeout(flightT); flightT = setTimeout(() => { buildFlight(); onFrame(); }, 120); });
+flightRO.observe(page);
+buildFlight();
+
+/* ================= JS 8. SCROLL LOOP: parallax (5.2) + plane ================= */
+const heroBg = $('#heroBg'), hero = $('#hero');
+let ticking = false;
+function onFrame() {
+  ticking = false;
+  const y = window.scrollY;
+  if (!RM && y < hero.offsetHeight * 1.2) heroBg.style.transform = `translate3d(0,${(y * 0.35).toFixed(1)}px,0)`;
+  updatePlane(y);
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onFrame); } }, { passive: true });
+addEventListener('resize', () => { if (!ticking) { ticking = true; requestAnimationFrame(onFrame); } }, { passive: true });
+
+/* ================= JS 9. AMBIENT: petals, glitter, candle glow ================= */
+function startAmbient() {
+  if (RM) return;
+  const small = innerWidth < 768;
+  // 5.10 falling petals: 10 phone / 18 desktop
+  let h = '';
+  const nP = small ? 10 : 18;
+  for (let i = 0; i < nP; i++) {
+    h += `<i class="petal" style="left:${rand(2, 96).toFixed(1)}%;animation-duration:${rand(13, 22).toFixed(1)}s;animation-delay:${(i * 0.9 + rand(0, 1.5)).toFixed(1)}s"><b class="${i % 3 === 0 ? 'mg' : 'rose'}" style="--s:${rand(.75, 1.25).toFixed(2)};animation-duration:${rand(2.8, 5.5).toFixed(1)}s"></b></i>`;
+  }
+  $('#petals').innerHTML = h;
+  // 5.11 glitter: 20–40 four-point sparkles
+  const cols = ['#C9A24A', '#E7C162', '#F3D27A', '#E8892B'];
+  const nG = small ? 22 : 36; h = '';
+  for (let i = 0; i < nG; i++) {
+    const s = rand(6, 13).toFixed(1);
+    h += `<svg class="tw" viewBox="-10 -10 20 20" style="left:${rand(2, 97).toFixed(1)}%;top:${rand(3, 96).toFixed(1)}%;width:${s}px;height:${s}px;color:${cols[i % 4]};animation-duration:${rand(2.6, 6).toFixed(1)}s;animation-delay:-${rand(0, 6).toFixed(1)}s"><use href="#sparkle"/></svg>`;
+  }
+  $('#glitter').innerHTML = h;
+  initGlow();
+}
+
+// 5.12 candle-glow cursor (desktop) + tap ripple (touch). One canvas, sleeps when idle.
+function initGlow() {
+  const cv = $('#glow'), ctx = cv.getContext('2d');
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  let W = 0, H = 0;
+  const size = () => { W = innerWidth; H = innerHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+  size(); addEventListener('resize', size, { passive: true });
+  const trail = [], ripples = [];
+  let mx = -999, my = -999, last = 0, hasMouse = false, running = false;
+  const wake = () => { if (!running) { running = true; requestAnimationFrame(loop); } };
+  addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse') return;
+    mx = e.clientX; my = e.clientY; hasMouse = true; last = performance.now();
+    trail.push({ x: mx, y: my, t: last }); if (trail.length > 22) trail.shift(); wake();
+  }, { passive: true });
+  addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') return; ripples.push({ x: e.clientX, y: e.clientY, t: performance.now() }); wake(); }, { passive: true });
+  document.addEventListener('mouseleave', () => { hasMouse = false; });
+  function blob(x, y, r, a) {
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, `rgba(255,200,120,${a})`); g.addColorStop(.45, `rgba(232,137,43,${a * .45})`); g.addColorStop(1, 'rgba(232,137,43,0)');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+  }
+  function loop(now) {
+    ctx.clearRect(0, 0, W, H); let alive = false;
+    for (let i = trail.length - 1; i >= 0; i--) {
+      const p = trail[i], age = now - p.t;
+      if (age > 450) { trail.splice(i, 1); continue; }
+      const k = 1 - age / 450; blob(p.x, p.y, 8 + 16 * k, .16 * k); alive = true;
+    }
+    const idle = now - last;
+    if (hasMouse && idle < 2200) {
+      const fade = idle < 1400 ? 1 : 1 - (idle - 1400) / 800;
+      const f = Math.sin(now / 90) * 2 + Math.sin(now / 37) * 1.5 + (Math.random() - .5) * 2;
+      blob(mx, my, 48 + f, .3 * fade); blob(mx, my - 2, 12 + f * .3, .5 * fade); alive = true;
+    }
+    for (let i = ripples.length - 1; i >= 0; i--) {
+      const r = ripples[i], age = now - r.t;
+      if (age > 800) { ripples.splice(i, 1); continue; }
+      const k = age / 800;
+      blob(r.x, r.y, 20 + 50 * k, .32 * (1 - k));
+      ctx.strokeStyle = `rgba(201,162,74,${.6 * (1 - k)})`; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(r.x, r.y, 8 + 44 * k, 0, 7); ctx.stroke();
+      alive = true;
+    }
+    if (alive) requestAnimationFrame(loop); else { running = false; ctx.clearRect(0, 0, W, H); }
+  }
+}
+
+/* ================= JS 10. WISH LANTERNS (5.8) ================= */
+$('#lanternBtn').addEventListener('click', () => {
+  const sky = $('#sky');
+  for (let i = 0; i < 3; i++) {
+    const l = document.createElement('div'); l.className = 'lantern'; l.innerHTML = '<i></i>';
+    l.style.left = `calc(${22 + i * 28}% + ${rand(-14, 14).toFixed(0)}px - 22px)`;
+    sky.appendChild(l);
+    const frames = RM
+      ? [{ opacity: 0, transform: 'translate3d(0,-40vh,0)' }, { opacity: 1, offset: .3 }, { opacity: 0, transform: 'translate3d(0,-40vh,0)' }]
+      : [{ transform: 'translate3d(0,0,0) scale(.95)', opacity: 0 }, { opacity: 1, offset: .08 },
+         { transform: `translate3d(${rand(-40, 40).toFixed(0)}px,-60vh,0) scale(.78)`, opacity: 1, offset: .6 },
+         { transform: `translate3d(${rand(-70, 70).toFixed(0)}px,-125vh,0) scale(.55)`, opacity: 0 }];
+    const anim = l.animate(frames, { duration: RM ? 2200 : 7000 + i * 900, delay: i * 380, easing: 'cubic-bezier(.3,.1,.4,1)', fill: 'both' });
+    anim.onfinish = () => l.remove();
+  }
+  toast('Your wishes are floating up to Aishwarya & Arpit.');
+});
+}
+</script>
+</body>
+</html>
